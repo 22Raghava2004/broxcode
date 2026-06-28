@@ -15,7 +15,13 @@ switch(true){
     case num>60:
         console.log('u are senior citizen')
         break;
+    case num>80 :
+        console.log('u are too old s citizen')
+        break;
+
     default:
         console.log('u still not born')
 
 }
+
+
